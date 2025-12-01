@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header id="hero">
+        <video autoplay loop muted id="video-background">
+            <source src="port.mp4" type="video/mp4">
+        </video>
+
+      
+        <nav class="navbar">
+            <span class="logo">My Portfolio</span>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="menu-button">☰</button>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Nima Gelu Sherpa</h1>
+            <p>Frontend Developer & UI/UX Enthusiast</p>
+        </div>
+    </header>
+
+    
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Welcome to my page. I am a passionate Frontend Developer and UI/UX Enthusiast currently working on several projects related to modern web design and interactive user experiences.
+            I love programming and constantly improving my skills every day. It motivates me to push my limits, grow as a developer, and work toward becoming one of the top professionals in the field. 
+            I enjoy creating clean, functional, and visually appealing digital experiences that make an impact.
+        </p>
+    </section>
+
+   
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">UI/UX</div>
+        </div>
+    </section>
+
+   
+    <section id="projects">
+        <h2>Projects</h2>
+        <div id="projects-grid">
+            <div class="project-card">
+                <h3>Banking App</h3>
+                <p>Developed using Java with GUI using JFrame. Supports deposit, withdrawal, and transfer of funds.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Weather Forecasting App</h3>
+                <p>Frontend: HTML, CSS, JavaScript; Backend: PHP & MySQL to store and fetch weather data.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>To-do Task App</h3>
+                <p>Made using HTML, CSS, JavaScript, and Figma for UI/UX design.</p>
+            </div>
+        </div>
+    </section>
+
+   
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contact-form-id">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+ 
+    <div id="toast"></div>
+
+ 
+    <footer>
+        <p>© 2025 Nima Gelu Sherpa</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
